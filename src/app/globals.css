@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #faf9f5;
+  color: #132a27;
+  background-image: radial-gradient(rgba(15, 118, 110, 0.08) 1.5px, transparent 1.5px),
+    radial-gradient(rgba(217, 119, 6, 0.06) 1.2px, transparent 1.2px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+}
+
+.dark body {
+  background-color: #0b1716;
+  color: #ecfdf5;
+  background-image: radial-gradient(rgba(45, 212, 191, 0.09) 1.5px, transparent 1.5px),
+    radial-gradient(rgba(251, 191, 36, 0.05) 1.2px, transparent 1.2px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
